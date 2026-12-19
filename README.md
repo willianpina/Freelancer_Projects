@@ -1,87 +1,165 @@
-## **Freelance Journey in Data Science**
+<div align="center">
 
-As a freelancer passionate about data science, my journey has always been driven by curiosity and the desire to delve into the vast sea of data. With each project, I strive not only to apply my technical knowledge but also to deeply dive into the stories that data can tell.
+# Freelance Projects in Data Science
 
-**Passion for Data Science**
+**Selected data science and machine learning projects delivered as freelance collaborations by Willian Pina.**
 
-My passion for data science is fueled by the fascination of how data, when properly interpreted, can reveal patterns, predict trends, and unravel mysteries. This field, balancing on the frontier between technical skill and creativity, allows me not just to solve complex problems but also to transform raw data into valuable insights and engaging stories.
+Two case studies: optimization of a convolutional neural network for CIFAR-100 image
+classification, and an analysis of the global and UK renewable energy market with
+forecasts to 2030, prepared for the Blockchain Climate Institute (BCI).
 
-**Collaborating on Projects**
+[![Projects: 2](https://img.shields.io/badge/projects-2-0D9488?style=flat-square)](#2-project-index)
+[![Areas: Deep Learning · Energy Analytics](https://img.shields.io/badge/areas-Deep%20Learning%20%C2%B7%20Energy%20Analytics-1E293B?style=flat-square)](#2-project-index)
+[![Stack: Python · TensorFlow](https://img.shields.io/badge/stack-Python%20%C2%B7%20TensorFlow-0F172A?style=flat-square)](#3-repository-structure)
+[![License: MIT](https://img.shields.io/badge/license-MIT-334155?style=flat-square)](LICENSE)
 
-A vital part of my freelance experience is collaborating on other people’s projects. For me, each project is a new adventure and an opportunity to learn. Working together with other professionals and clients not only expands my horizons but also allows me to make a significant contribution to the success of the projects. I firmly believe that through collaboration, we can achieve results that are much greater than the sum of individual parts.
+[Project index](#2-project-index) ·
+[Repository structure](#3-repository-structure) ·
+[Machine Learning Optimization](#4-machine-learning-optimization-cnn-on-cifar-100) ·
+[Renewable Energy Analytics](#5-renewable-energy-analytics)
 
-**Featured Projects**
-
-Below, I share some of the projects I had the pleasure to collaborate on, demonstrating my versatility and commitment to excellence in data science:
-
-## **1. Machine Learning Optimization**
-
-### **Convolutional Neural Network Improvement Project with CIFAR-100**
-
-#### Overview
-This project involves analyzing and enhancing an initially weak convolutional neural network, provided in the `FinalProj23.ipynb` file. The goal is to improve the network's performance within 15 training epochs, using a GPU.
-
-#### Methodology
-1. **Baseline Performance Analysis**: The initial code is run to establish a baseline for performance.
-2. **Implementation and Improvements**: Modifications are made to the network architecture and training methods. The changes aim to exceed a baseline accuracy of 44% on the CIFAR-100 dataset, which contains 32x32 colored images of 100 different classes.
-3. **Validation and Testing**: 10% of the dataset is reserved for validation. The project focuses on improving accuracy for both the best and worst-performing classes.
-
-#### Techniques Used
-- **Snapshot Ensemble**: Implementation of a snapshot ensemble with at least 5 snapshots to enhance classification.
-- **Architecture Optimizations**: Addition or removal of layers to optimize performance for the 100 classes.
-
-#### Results and Discussion
-- **Detailed Analysis**: Detailed discussion on the strategies attempted, what worked and what didn’t, along with justification for each change made.
-- **Enhanced Performance**: Report on the achieved accuracy, highlighting the accuracy of the best and worst class.
-
-#### Contributions
-- **Credits and References**: All external sources used are duly credited.
-
-This project not only challenges technical skills in data science and machine learning but also emphasizes the importance of experimentation and critical analysis in the process of optimizing machine learning models.
-
-Link[ Machine Learning Optimization](https://github.com/willianpina/Freelancer_Projects/blob/main/ML%20Model%20Optimization/FINAL_PROJECT23_V1.ipynb)
+</div>
 
 ---
-## **2. Renewable Energy Analytics Project**
-### Renewable Energy Market Analysis Project with UNSD Energy Dataset
 
-#### Overview
-This project focuses on analyzing the global and UK-specific trends in renewable energy, primarily wind and solar power, using the UNSD Energy Statistics Database and the UNSD Annual Questionnaire on Energy Statistics. The goal is to inform the development of blockchain-based technical assistance projects under the Blockchain Climate Institute (BCI).
+## Contents
 
-#### Methodology
-1. **Global Trends Analysis**: Utilize statistical analysis and data visualization techniques to identify trends in wind and solar energy production worldwide.
-2. **Country-Specific Energy Market Analysis**: Conduct in-depth analysis of the UK's energy market, focusing on shifts in energy categories and flow patterns.
-3. **Future Energy Production Forecasting**: Employ time series analysis and predictive modeling to project future trends in wind and solar energy production up to 2030.
-4. **Energy Clustering Analysis**: Implement machine learning techniques, like K-means clustering, to group countries based on their energy mix.
-5. **Data Quality Assessment**: Perform a comprehensive assessment of the dataset to ensure accuracy and reliability of the analysis.
-
-#### Techniques Used
-- **Statistical Analysis and Data Visualization**: To observe trends and make the data easily understandable.
-- **Machine Learning Clustering**: K-means clustering for grouping countries based on their energy production metrics.
-- **Predictive Modeling**: To forecast future energy production trends, using models best suited for time series data.
-
-#### Results and Discussion
-1. **Detailed Analysis**: A thorough discussion of the trends observed globally and in the UK, including leading countries in renewable energy adoption.
-2. **Future Trends Prediction**: Insights into projected energy production patterns up to 2030.
-3. **Clustering Insights**: Analysis of how countries cluster based on their energy mix.
-4. **Data Quality Insights**: Assessment of the dataset's quality and potential biases.
-5. **Stakeholder-Specific Insights**: Identification of trends and opportunities relevant to energy companies and real estate managers.
-
-#### Contributions
-- **Briefing Notes**: Drafting of comprehensive briefing notes for the DRS1 and DG meetings, focusing on sustainable finance project concepts.
-- **Interactive Dashboard**: Development of an interactive dashboard to visually represent energy trends and predictions.
-- **Strategic Recommendations**: Providing actionable recommendations for blockchain-based project development.
-
-#### Credits and References
-- All external sources and methodologies used in this analysis are duly credited.
-- Data sourced from the UNSD Energy Statistics Database and the Annual Questionnaire on Energy Statistics.
-
-This project blends technical expertise in data analysis and machine learning with a strategic focus on renewable energy trends, aiming to support the development of sustainable and impactful blockchain-based projects in the energy sector.
-
-Link[ Renewable Energy Analytics Project](https://github.com/willianpina/Freelancer_Projects/blob/main/Energy%20Market%20Data%20Analysis/energy-market-data-analysis_version2.ipynb)
-
---- 
-
-Each of these projects represents a milestone in my journey, where I was able to apply my skills, learn new techniques, and above all, contribute to transforming data into well-founded decisions and strategies.
+1. [Overview](#1-overview)
+2. [Project index](#2-project-index)
+3. [Repository structure](#3-repository-structure)
+4. [Machine Learning Optimization: CNN on CIFAR-100](#4-machine-learning-optimization-cnn-on-cifar-100)
+5. [Renewable Energy Analytics](#5-renewable-energy-analytics)
+6. [License](#6-license)
 
 ---
+
+## 1. Overview
+
+This repository presents freelance projects in data science in which Willian Pina
+collaborated. Each project is stored in its own folder with the analysis notebook and the
+supporting data, models or reference documents.
+
+| Item | Value |
+| --- | --- |
+| Author | Willian Pina |
+| Number of projects | 2 |
+| Main language | Python (Jupyter notebooks) |
+| Domains | Deep learning model optimization; renewable energy market analytics |
+| License | [MIT](LICENSE) |
+
+Metrics and findings quoted below come from the notebooks stored in this repository and
+from the previous version of this README.
+
+---
+
+## 2. Project index
+
+| # | Case / domain | Problem | Technical approach | Deliverable |
+| ---: | --- | --- | --- | --- |
+| 1 | [Machine Learning Optimization](#4-machine-learning-optimization-cnn-on-cifar-100) · Computer vision | Improve a weak CNN on CIFAR-100 beyond 44% accuracy within 15 training epochs on GPU | Architecture refinement, Snapshot Ensemble, Keras Tuner (Hyperband) hyperparameter search · TensorFlow | [Notebook](<ML Model Optimization/FINAL_PROJECT23_V1.ipynb>) · [HTML](<ML Model Optimization/FINAL_PROJECT23_V1.html>) · [PDF](<ML Model Optimization/FINAL_PROJECT23_V1.pdf>) |
+| 2 | [Renewable Energy Analytics](#5-renewable-energy-analytics) · Energy market, sustainability | Briefing for BCI leadership on global and UK wind and solar trends, forecasts to 2030 and country grouping | Statistical analysis and visualization, time series forecasting, K-means clustering, data quality assessment · pandas, statsmodels, scikit-learn | [Notebook](<Energy Market Data Analysis/energy-market-data-analysis_version2.ipynb>) · [BCI notes (PDF)](<Energy Market Data Analysis/BCI_Notes.pdf>) |
+
+---
+
+## 3. Repository structure
+
+| Path | Content |
+| --- | --- |
+| [ML Model Optimization/](<ML Model Optimization>) | `FINAL_PROJECT23_V1.ipynb`, `.html` and `.pdf` versions; saved models in `models/` and `snapshots/`; Keras Tuner trials in `my_dir/cifar100_kt/`; dev container configuration |
+| [Energy Market Data Analysis/](<Energy Market Data Analysis>) | `energy-market-data-analysis_version2.ipynb`; `BCI_Notes.pdf`; raw UN data in `raw_data/` and `DOWNLOADED/`; combined data in `data/`; dev container configuration |
+| [LICENSE](LICENSE) | MIT License |
+
+Both project folders include a `.devcontainer.json` based on the `nvcr.io/nvidia/tensorflow:23.10-tf2-py3` image with GPU access.
+
+---
+
+## 4. Machine Learning Optimization: CNN on CIFAR-100
+
+### Problem
+
+Analyze and improve a weak convolutional neural network provided in `FinalProj23.ipynb`,
+exceeding a baseline accuracy of 44% on CIFAR-100 within 15 training epochs, using a GPU.
+CIFAR-100 contains 32 × 32 color images in 100 classes; 10% of the data is reserved for
+validation. The evaluation also considers the accuracy of the best and worst-performing classes.
+
+### Approach
+
+| Stage | Description |
+| --- | --- |
+| Baseline evaluation | Run the provided CNN to establish baseline performance, including best-class and worst-class accuracy |
+| Architecture refinement | CNN with three convolutional blocks using pre-activation batch normalization, MaxPooling and Dropout with rates increasing with depth; larger filters in the first convolutional layer; dense layers and softmax output for 100 classes |
+| Training setup | Sparse categorical cross-entropy, Adam optimizer, ModelCheckpoint, EarlyStopping and LearningRateScheduler callbacks, 15 epochs |
+| Snapshot Ensemble | Custom callback that saves model snapshots at intervals and applies a cyclical learning rate schedule |
+| Hyperparameter tuning | Keras Tuner Hyperband over number of filters, dense units, dropout rate, learning rate and activation functions (`relu`, `leaky_relu`, `tanh`) |
+
+### Results
+
+| Result | Value | Source |
+| --- | ---: | --- |
+| Target accuracy | 44% within 15 epochs | Notebook |
+| Final test accuracy (Snapshot Ensemble approach) | **45.07%** | Notebook |
+| Test accuracy after Hyperband tuning | 37.96% | Notebook |
+| Baseline best-class accuracy (class ID 17) | 0.87 | Notebook output |
+| Baseline worst-class accuracy (class ID 55) | 0.0 | Notebook output |
+
+The notebook reports that Snapshot Ensembling improved the accuracy of the worst class
+(ID 55), and discusses signs of overfitting in the baseline and tuned models.
+
+Deliverables: [FINAL_PROJECT23_V1.ipynb](<ML Model Optimization/FINAL_PROJECT23_V1.ipynb>) · [HTML version](<ML Model Optimization/FINAL_PROJECT23_V1.html>) · [PDF version](<ML Model Optimization/FINAL_PROJECT23_V1.pdf>)
+
+---
+
+## 5. Renewable Energy Analytics
+
+### Problem
+
+Briefing assigned by the Director of Research (Finance) (DRS1) for the Director-General (DG)
+of the Blockchain Climate Institute (BCI), to support blockchain-based technical assistance
+projects. The analysis uses the UNSD Energy Statistics Database and the UNSD Annual
+Questionnaire on Energy Statistics, covering 1990 to 2021.
+
+### Objectives
+
+1. Identify global trends in wind and solar energy production and the leading countries.
+2. Examine trends in the UK energy market and significant shifts in energy categories and flows.
+3. Forecast wind and solar production globally and in the UK up to 2030.
+4. Group countries by energy mix with clustering.
+5. Assess data quality and extract insights for stakeholders.
+
+### Approach
+
+| Objective | Method |
+| --- | --- |
+| Global and UK trends | Statistical analysis and data visualization |
+| Forecasts to 2030 | Time series analysis and predictive modeling |
+| Country grouping | K-means clustering, number of clusters assessed with the elbow method |
+| Data quality | Assessment of dataset quality and potential biases |
+
+### Findings recorded in the notebook
+
+- **Global trends:** solar and wind production increased over the period; wind shows fluctuations but an overall positive trend.
+- **United Kingdom (2016–2020):** solar production grew gradually, while wind production grew more strongly and steadily.
+- **Forecasts to 2030:** continued growth for solar and wind, with a more pronounced increase for wind, especially globally.
+- **Clustering:** the elbow method supports three clusters. Most countries fall into Cluster 0 (lower wind and solar production); Cluster 1 includes China and the United States; Cluster 2 includes Germany, India, Italy, Japan and Spain.
+- **UK categories:** categories related to fuelwood and vegetal waste, including household consumption, show significant increases.
+- **Leading countries in 2021:** the notebook lists Thailand, Argentina and Kazakhstan as the top three for solar, and Argentina, Uruguay and Thailand as the top three for wind, within the subset covered by the dataset.
+
+### Contributions
+
+- Briefing notes for the DRS1 and DG meetings, focused on sustainable finance project concepts.
+- Interactive dashboard of energy trends and predictions.
+- Strategic recommendations for blockchain-based project development.
+
+Deliverables: [energy-market-data-analysis_version2.ipynb](<Energy Market Data Analysis/energy-market-data-analysis_version2.ipynb>) · [BCI_Notes.pdf](<Energy Market Data Analysis/BCI_Notes.pdf>) · [Project folder](<Energy Market Data Analysis>)
+
+---
+
+## 6. License
+
+This repository is distributed under the [MIT License](LICENSE).
+
+<div align="center">
+
+<sub>Freelance Projects in Data Science · Willian Pina</sub>
+
+</div>
